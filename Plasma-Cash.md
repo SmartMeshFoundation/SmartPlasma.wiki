@@ -1,3 +1,4 @@
+![](https://github.com/SmartMeshFoundation/SmartPlasma/blob/master/images/PlasmaCash.png)
 # Components
 * Hyperledger Burrow - main internal blockchain with support EVM.
 * Mediator Smart Contract – smart contract which serves as a buffer between the user and Plasma Cash. Contracts of type like that can be multiple to avoid overflow storage. Its responsible for the follow task:           
