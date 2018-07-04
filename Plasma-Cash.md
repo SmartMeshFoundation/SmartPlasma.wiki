@@ -34,7 +34,7 @@ Standard transfer between User #1 and User #2
 2)	User #1 provide  proof his/her token balance with transactions to User #2
 3)	User #2 validate proof with Root Chain Smart Contract and information from his/ her local database (in the event if he’s already has on the balance of Plasma cash tokens of this type, then this information is in the user's database)
 4)	If proof is right, User #2 call about it to User #1
-5)	User #1 send transaction to Plasma Chash Operator
+5)	User #1 send transaction to Plasma Cash Operator
 6)	User #1 send information about it to User #2
 7)	Plasma Cash Operator once again validates the transaction and writes it to the block Plasma cash
 8)	Plasma Cash Operator validate block and record information in Hyperledger Burrow
