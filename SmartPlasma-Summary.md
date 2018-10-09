@@ -1,4 +1,4 @@
-Smart Plasma
+  ## Smart Plasma  
 Smart Plasma is a Plasma Cash implementation with checkpoint mechanism and additional “nonce” field in the structure of Plasma Cash transaction. The idea of working with checkpoints was taken from Plasma XT, but implemented differently.
 Consensus
 SmartPlasma consensus mechanism like Plasma Cash base on one-operator validation (Proof-of-Authority). But nothing prevents to implement consensus mechanism on the basis of set of validators (Proof-of-Stake).
@@ -29,7 +29,7 @@ Rest of transactions with nonce> 0, operator checks by another method.
 The operator looks at the child chain number of block where deposit was spent last time.
 This block finds transaction you are looking for. If nonce current transactions are not equal to nonce + 1 of previous transaction, then operator believes that current transaction is not valid and doesn’t accept it. 
 Also, operator checks other fields of current transaction, but these checks don’t differ from checks in Plasma Cash.
-![图片_3.png](https://upload-images.jianshu.io/upload_images/528413-b119c9a29104eda0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+ ![图片_3.png](https://upload-images.jianshu.io/upload_images/528413-b119c9a29104eda0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
  
 
 In block # 1 users A and E create a "zero transaction", where for coin 2  new and old owner is E and for coin 4 new and old owner is A.
